@@ -261,7 +261,7 @@ section{position:relative}
 @media(max-width:760px){.timeline article{grid-template-columns:1fr;gap:4px}}
 .contact{padding-top:72px;padding-bottom:60px}
 .contact .sec-title{margin-top:10px}
-.contact-row{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:18px;margin-top:30px}
+.contact-row{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:18px;margin-top:30px}
 .bubble{--c:#141414;position:relative;display:flex;align-items:center;gap:14px;padding:16px 18px;background:#fff;border:1px solid var(--line);
   border-radius:22px 22px 22px 4px;box-shadow:0 1px 0 rgba(0,0,0,.03),0 14px 30px -22px rgba(0,0,0,.35);
   transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;opacity:0;animation:bubIn .5s cubic-bezier(.2,.8,.2,1) forwards}
