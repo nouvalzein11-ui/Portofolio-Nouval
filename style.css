@@ -345,3 +345,8 @@ section{position:relative}
 .arc-desc .src{font-size:12.5px;color:var(--mute)}.arc-desc .btn{margin-top:4px;display:inline-block}
 @media(max-width:860px){.arc-desc ul{grid-template-columns:1fr}}
 .arc-body{height:auto!important;overflow:visible}
+.data-note{display:flex;gap:14px;align-items:flex-start;max-width:860px;margin:22px 0 30px;padding:16px 20px;border:1px solid #f0c3b9;border-left:4px solid var(--accent);border-radius:10px;background:var(--accent-soft);color:#5a2a20}
+.data-note svg{flex:0 0 22px;width:22px;height:22px;margin-top:1px;fill:none;stroke:var(--accent);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.data-note b{display:block;color:#7a2416;font-size:15.5px;margin-bottom:4px}
+.data-note p{margin:0;font-size:14.5px;line-height:1.6}
+.dummy-badge{flex:0 0 auto;margin:0 12px 0 10px;padding:4px 9px;border-radius:999px;background:var(--accent);color:#fff;font:700 10.5px/1 Inter,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
