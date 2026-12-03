@@ -350,3 +350,24 @@ section{position:relative}
 .data-note b{display:block;color:#7a2416;font-size:15.5px;margin-bottom:4px}
 .data-note p{margin:0;font-size:14.5px;line-height:1.6}
 .dummy-badge{flex:0 0 auto;margin:0 12px 0 10px;padding:4px 9px;border-radius:999px;background:var(--accent);color:#fff;font:700 10.5px/1 Inter,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+
+/* ---- Desktop: fill the right side (two-column heads, intro side card) ---- */
+.glance{display:none}
+@media(min-width:980px){
+  .big{max-width:none}
+  .intro{grid-template-columns:132px minmax(0,1fr) 300px;gap:32px}
+  .glance{display:block;align-self:start;border-left:1px solid var(--line);padding-left:28px}
+  .glance dl{display:grid;gap:14px}
+  .glance dt{font:700 11px/1.3 var(--sans);letter-spacing:.09em;text-transform:uppercase;color:var(--mute)}
+  .glance dd{font-size:14.5px;color:var(--ink);margin-top:3px}
+  .sec-head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);column-gap:56px;align-items:end}
+  .sec-head > .kicker,.sec-head > .data-note{grid-column:1/-1}
+  .sec-head > .sec-title{grid-column:1;margin-bottom:0}
+  .sec-head > .dek{grid-column:2;max-width:none;padding-bottom:4px}
+  .sec-head > .data-note{max-width:none;margin-top:30px}
+  .story.feature{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);column-gap:56px;align-items:end}
+  .story.feature > *{grid-column:1/-1}
+  .story.feature > .story-title{grid-column:1;margin-bottom:22px}
+  .story.feature > .story-dek{grid-column:2;max-width:none}
+}
+@media print{.glance{display:none!important}}
